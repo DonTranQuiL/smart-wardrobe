@@ -9,6 +9,7 @@ Created by **Don TranQUiL**
 [![HACS Validation](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/hacs.yaml/badge.svg)](https://github.com/DonTranQuiL/smart-wardrobe/actions)
 [![GitHub Release](https://img.shields.io/github/v/release/DonTranQuiL/smart-wardrobe?style=flat-square)](https://github.com/DonTranQuiL/smart-wardrobe/releases)
 [![Pytest](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/pytest.yml/badge.svg)](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/pytest.yml)
+[![CodeQL](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/codeql.yml/badge.svg)](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/codeql.yml)
 [![Discord](https://img.shields.io/badge/Discord-join%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/qaHPTTKHae)
 [![Liberapay patrons](https://img.shields.io/liberapay/patrons/Malosaaa.svg?logo=liberapay)](https://liberapay.com/Malosaaa/donate)
 [![Liberapay goal](https://img.shields.io/liberapay/goal/Malosaaa.svg?logo=liberapay)](https://liberapay.com/Malosaaa/donate)
@@ -156,6 +157,12 @@ filter:
       state: "Dirty"
 show_empty: false
 ```
+
+## 🔒 Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/smart-wardrobe/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/smart-wardrobe/security/policy) to report a security issue privately.
 
 ---
 
